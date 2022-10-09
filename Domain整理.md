@@ -1,9 +1,7 @@
 ## 概要
 要件定義がふわふわなので、ドメインを考えてみる
 
-## 検討
-
-### Topic Table
+## Topic Table
 ```
 - topic
   - id
@@ -13,14 +11,16 @@
   - Userのfavoriteとかは、Topicに含めるべきなのか？
   - 汎用的なtopicはcontentしかないので、user情報は他とくみあわせるべき
 
-### User Table
+## OwnTopic
 ```
-- user
-  - uuid
-  - favorites
+- owner(uuid)
+  - ownTopics[]
     - topicId
-  - 
+    - isFavorite
+    - memo(string)
 ```
+
+
 - スコープ検討
   - 話題メモとかどこに持つのがいいんだろ
     - 話題メモテーブル作って、user: memo = 1:n テーブルreferenceするのか？
@@ -31,16 +31,7 @@
       - いや、memoテーブルの構造をuuidで作ればいいんじゃね？？？
          - めっちゃ分散するな～～～
          - 機能ごとに分散するんじゃなくて、ownTopicにした方が良さそう
-
-## OwnTopic
-```
-- owner(uuid)
-  - ownTopics[]
-    - topicId
-    - isFavorite
-    - memo(string)
-```
-- これか～～～
+- これか～～～userいらんかった
 
 ## TODO
 - [ ] Firestoreでcross-refできるんだろか
