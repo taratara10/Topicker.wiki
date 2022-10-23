@@ -32,3 +32,5 @@
   - 既読機能
   - 検索機能の充実
 - timeStampつけるかも
+- ユーザーの実績画面
+  - https://github.com/taratara10/Topicker/issues/44
