@@ -15,14 +15,12 @@
     - 押したらLottieアニメーション
   - メモボタン(ver2.0)
     - 押したらスライドアップでメモ画面に遷移アニメーション
-  - topAppBar
-    - menuで画面遷移(単機能ならプルダウン不要では？)
+  - 
 
-- `HistoryScreen`
+- `CollectionScreen`
   - topicScreenで閲覧済みのステータスのtopicを一覧表示
-  - クリックすると、、、メモ？
+  - クリックするとメモとか詳細
   - favoriteでfilter切り替えしたい
-    - これもviewPager + tab ?
 
 
 ## 機能検討
@@ -33,3 +31,4 @@
 - getTopicで未読を出ないようにする(有料オプション)
   - 既読機能
   - 検索機能の充実
+- timeStampつけるかも
