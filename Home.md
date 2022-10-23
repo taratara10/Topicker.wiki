@@ -1,1 +1,5 @@
-Welcome to the Topicker wiki!
+機能要件とか技術スタックとかをdoc化してまとめるとこ。
+
+→のslidbarから適宜見てください
+
+
