@@ -16,25 +16,15 @@
 - owner(uuid)
   - ownTopics[]
     - topicId
+    - title
     - isFavorite
     - memo(string)
 ```
 
 
 - スコープ検討
-  - 話題メモとかどこに持つのがいいんだろ
-    - 話題メモテーブル作って、user: memo = 1:n テーブルreferenceするのか？
-    - topic-titleをduplicateしようかと思ったけど、誤字修正したいので直持ちはやめよう、id参照
-    - Firestoreでcross-refできるんだろか
-    - Userがidのrefを持つか、メモごと直持ちするか
-      - Fat userになるので、refにしよう
-      - いや、memoテーブルの構造をuuidで作ればいいんじゃね？？？
-         - めっちゃ分散するな～～～
-         - 機能ごとに分散するんじゃなくて、ownTopicにした方が良さそう
-- これか～～～userいらんかった
-
-## TODO
-- [ ] Firestoreでcross-refできるんだろか
+  - これか～～～userいらんかった
+  - timestampを追加してもよさげ
 
 
 
