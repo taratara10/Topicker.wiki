@@ -7,9 +7,6 @@
   - id
   - title
 ```
-- これにどこまで含めるべきか
-  - Userのfavoriteとかは、Topicに含めるべきなのか？
-  - 汎用的なtopicはcontentしかないので、user情報は他とくみあわせるべき
 
 ## OwnTopic
 ```
@@ -18,7 +15,7 @@
     - topicId
     - title
     - isFavorite
-    - memo(string)
+    - isRegistered
 ```
 
 
